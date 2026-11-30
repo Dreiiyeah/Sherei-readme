@@ -14,6 +14,10 @@ This repository is part of our CS 3 coursework for Grade 9-Cesium under our inst
 | Monday | 4:00 PM – 5:00 PM |
 | Wednesday | 4:00 PM – 5:00 PM |
 | Friday | 3:30 PM – 4:30 PM |
+## Tools We Use
+- *GitHub* – For hosting our repository, managing branches, and collaborating on code.
+- *Visual Studio Code* – For writing and editing code.
+- *Google Docs* – For documenting our work and organizing ideas.
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
