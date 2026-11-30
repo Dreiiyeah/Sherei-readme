@@ -8,6 +8,10 @@ This repository is part of our CS 3 coursework for Grade 9-Cesium under our inst
 |------|------|-----------------|
 | Andrei Gian N. Pascua | Developer | [@Dreiiyeah](https://github.com/Dreiiyeah) |
 | Sheryn M. Tambak | Co-Developer | [@shockolate404](https://github.com/shockolate404) |
+## Tools We Use
+- *GitHub* – For hosting our repository, managing branches, and collaborating on code.
+- *Visual Studio Code* – For writing and editing code.
+- *Google Docs* – For documenting our work and organizing ideas.
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
