@@ -8,6 +8,12 @@ This repository is part of our CS 3 coursework for Grade 9-Cesium under our inst
 |------|------|-----------------|
 | Andrei Gian N. Pascua | Developer | [@Dreiiyeah](https://github.com/Dreiiyeah) |
 | Sheryn M. Tambak | Co-Developer | [@shockolate404](https://github.com/shockolate404) |
+## Meeting Schedule
+| Day  | Time |
+| ---- | ---- |
+| Monday | 4:00 PM – 5:00 PM |
+| Wednesday | 4:00 PM – 5:00 PM |
+| Friday | 3:30 PM – 4:30 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
